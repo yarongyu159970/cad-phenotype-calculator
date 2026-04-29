@@ -1,0 +1,85 @@
+{
+  "model_type": "L2-penalized multinomial logistic regression classifier",
+  "features": [
+    "whole lesion volume",
+    "CT-FFR-RCA",
+    "LAD_MBF",
+    "RCA_PCBV",
+    "TC",
+    "CT-FFR-LcX",
+    "LAD_PCBV",
+    "IMV",
+    "low attenuation volume",
+    "HbA1c",
+    "LAD_TTP",
+    "FG",
+    "CT-FFR-LAD"
+  ],
+  "input_spec": {
+    "defaults": {
+      "whole lesion volume": 147.93,
+      "CT-FFR-RCA": 0.95,
+      "LAD_MBF": 151.1985714285714,
+      "RCA_PCBV": 9.73,
+      "TC": 4.28,
+      "CT-FFR-LcX": 0.96,
+      "LAD_PCBV": 10.158571428571431,
+      "IMV": 0.02,
+      "low attenuation volume": 5.11129,
+      "HbA1c": 6.2,
+      "LAD_TTP": 11.051428571428572,
+      "FG": 5.66,
+      "CT-FFR-LAD": 0.92
+    },
+    "numeric_features": [
+      "whole lesion volume",
+      "CT-FFR-RCA",
+      "LAD_MBF",
+      "RCA_PCBV",
+      "TC",
+      "CT-FFR-LcX",
+      "LAD_PCBV",
+      "IMV",
+      "low attenuation volume",
+      "HbA1c",
+      "LAD_TTP",
+      "FG",
+      "CT-FFR-LAD"
+    ],
+    "categorical_choices": {}
+  },
+  "cluster_labels": {
+    "1": "Cluster 1 (Mild Disease Phenotype)",
+    "2": "Cluster 2 (Metabolic-Driven Phenotype)",
+    "3": "Cluster 3 (Advanced Atherosclerotic Phenotype)"
+  },
+  "training_notes": {
+    "n_clusters_used": 3,
+    "feature_selection": "Consensus ranking integrating LASSO and Boruta",
+    "top_n_features": 13,
+    "cluster_risk_ordering": "Risk-ordered by derivation-cohort composite MACE"
+  },
+  "cluster_mapping_table": [
+    {
+      "raw_cluster": 3,
+      "event_rate": 0.05482456140350877,
+      "events": 25,
+      "n": 456,
+      "risk_rank_cluster": 1
+    },
+    {
+      "raw_cluster": 2,
+      "event_rate": 0.14741035856573706,
+      "events": 37,
+      "n": 251,
+      "risk_rank_cluster": 2
+    },
+    {
+      "raw_cluster": 1,
+      "event_rate": 0.4716981132075472,
+      "events": 50,
+      "n": 106,
+      "risk_rank_cluster": 3
+    }
+  ]
+}
