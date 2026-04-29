@@ -18,13 +18,8 @@ import streamlit as st
 # -----------------------------------------------------------------------------
 # Configuration
 # -----------------------------------------------------------------------------
-DEFAULT_BASE_DIR = os.environ.get(
-    "MODEL_OUTPUT_DIR",
-    "Analysis_Output_Final_v8_Enhanced_Top13_Full_36_60",
-)
-DEFAULT_ARTIFACT_DIR = Path(DEFAULT_BASE_DIR) / "Artifacts"
-DEFAULT_MODEL_FILE = DEFAULT_ARTIFACT_DIR / "final_projection_model.joblib"
-DEFAULT_META_FILE = DEFAULT_ARTIFACT_DIR / "final_projection_model_meta.json"
+DEFAULT_MODEL_FILE = Path("final_projection_model.joblib")
+DEFAULT_META_FILE = Path("final_projection_model_meta.json")
 
 MODEL_FILE = Path(os.environ.get("CAD_MODEL_FILE", str(DEFAULT_MODEL_FILE)))
 META_FILE = Path(os.environ.get("CAD_META_FILE", str(DEFAULT_META_FILE)))
